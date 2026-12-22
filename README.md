@@ -89,6 +89,22 @@ The Sequential CNN includes:
 - Dropout with a rate of 0.3
 - 10-unit softmax output layer
 
+## User Feedback and Prediction Correction
+
+The project also includes a user-guided correction option for cases where the model does not recognize an uploaded animal image correctly.
+
+If the model predicts the wrong animal, the user can provide the correct animal name through the correction option shown below the prediction. This allows the user to identify what the image actually contains and report the model's mistake.
+
+The intended correction workflow is:
+
+1. The user uploads an animal image.
+2. The model predicts one of the 10 supported animal classes.
+3. If the prediction is incorrect, the user selects or enters the correct animal class using the correction option.
+4. The corrected label can be collected as feedback for improving the classifier.
+5. Once corrected examples are added to the training data and the model is retrained, the model can learn from those examples and improve future predictions.
+
+**Important:** The uploaded `Animal.ipynb` notebook contains the CNN training workflow, but it does not show the user-interface code or the feedback-saving/retraining implementation. This section documents the application feature as described by the project author. A correction entered by a user does not automatically update a trained neural network unless the application saves that corrected example and uses it in a retraining or model-update process.
+
 ## Class Imbalance Handling
 
 The notebook calculates balanced class weights using the number of images in each class. These weights are passed to `model.fit()` through the `class_weight` argument so that classes with fewer images can receive greater weight during training.
@@ -133,5 +149,4 @@ The recorded training log includes a validation accuracy of **75.00%** at epoch 
 - The notebook does not show a separate test-set evaluation or classification report.
 
 ## Author
-
 Muhammad Sohail
