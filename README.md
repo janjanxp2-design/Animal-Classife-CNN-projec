@@ -116,16 +116,6 @@ Training callbacks:
 
 The recorded training log includes a validation accuracy of **75.00%** at epoch 34. This is a value observed in the training log; the notebook does not include a separate final test-set evaluation or a classification report.
 
-## Saved Model
-
-The notebook configures the best model checkpoint at:
-
-```text
-/content/drive/MyDrive/CNN first/models/Animal.keras
-```
-
-The checkpoint monitors validation accuracy and saves only when the validation accuracy improves.
-
 ## How to Run
 
 1. Open `Animal.ipynb` in Google Colab or Jupyter Notebook.
@@ -144,4 +134,4 @@ The checkpoint monitors validation accuracy and saves only when the validation a
 
 ## Author
 
-Add your name here.
+Muhammad Sohail
